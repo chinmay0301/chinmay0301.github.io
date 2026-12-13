@@ -19,6 +19,30 @@
         cursor: pointer;
       }
 
+      .grog3d-preview {
+        position: relative;
+      }
+
+      .grog3d-preview .comparison-label {
+        position: absolute;
+        top: 3px;
+        padding: 2px 5px;
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.97);
+        color: #191919;
+        font: bold 11px/1.2 Arial, sans-serif;
+        pointer-events: none;
+      }
+
+      .grog3d-preview .comparison-label.ours {
+        left: 21%;
+        color: #607d20;
+      }
+
+      .grog3d-preview .comparison-label.points {
+        right: 2%;
+      }
+
       .research-preview video {
         display: block;
         width: 100%;
@@ -105,10 +129,12 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:20px;width:25%;vertical-align:middle">
-                <button type="button" class="research-preview" aria-label="Grog3D teaser: Fern scene" aria-pressed="false">
-                  <video playsinline loop muted preload="none" width="2386" height="1440" poster="images/grog3d-slider-poster.jpg?v=2" aria-hidden="true">
+                <button type="button" class="research-preview grog3d-preview" aria-label="Grog3D teaser: Fern scene, Grog3D compared with VGGT points" aria-pressed="false">
+                  <video playsinline loop muted preload="none" width="2386" height="1440" poster="images/grog3d-slider-poster.jpg?v=3" aria-hidden="true">
                     <source src="https://chinmay0301.github.io/grog3d/assets/media/fern-1130a.mp4" type="video/mp4">
                   </video>
+                  <span class="comparison-label ours" aria-hidden="true">Grog3D</span>
+                  <span class="comparison-label points" aria-hidden="true">VGGT points</span>
                 </button>
               </td>
               <td style="vertical-align:middle">
