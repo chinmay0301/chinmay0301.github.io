@@ -50,6 +50,28 @@
         margin-bottom: 12px;
       }
 
+      .papers .highlighted {
+        --paper-tint: rgba(255, 230, 0, 0.2);
+        --paper-accent: inset 4px 0 #ffd700;
+      }
+
+      @media (min-width: 641px) {
+        .papers .highlighted td {
+          background: var(--paper-tint);
+          border-block: 4px solid white;
+        }
+
+        .papers .highlighted td:first-child {
+          border-radius: 4px 0 0 4px;
+          box-shadow: var(--paper-accent);
+        }
+
+        .papers .highlighted td:last-child {
+          border-radius: 0 4px 4px 0;
+          padding: 12px 12px 12px 0;
+        }
+      }
+
       @media (max-width: 640px) {
         .bio {
           grid-template-columns: 1fr;
@@ -74,6 +96,14 @@
           display: grid;
           gap: 10px;
           margin: 0 20px 24px;
+        }
+
+        .papers .highlighted {
+          margin-inline: 4px;
+          padding: 20px 16px;
+          background: var(--paper-tint);
+          box-shadow: var(--paper-accent);
+          border-radius: 4px;
         }
 
         .papers td {
@@ -211,7 +241,7 @@
 
           <h2 id="publications">Publications</h2>
           <table class="papers" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
+            <tr class="highlighted">
               <td style="padding:20px;width:25%;vertical-align:middle">
                 <button type="button" class="research-preview grog3d-preview" aria-label="Grog3D teaser: Fern scene, Grog3D compared with VGGT points" aria-pressed="false">
                   <video playsinline loop muted preload="none" width="2386" height="1440" poster="images/grog3d-slider-poster.jpg?v=3" aria-hidden="true">
@@ -308,7 +338,7 @@
               </td>
             </tr>
 
-            <tr onmouseout="marigolddefocus2025_stop()" onmouseover="marigolddefocus2025_start()">
+            <tr class="highlighted" onmouseout="marigolddefocus2025_stop()" onmouseover="marigolddefocus2025_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
                 <div class="one"">
                   <div class="two" id='marigold_image'><img src='images/marigold_defocus.gif' width="100%"></div>
@@ -344,7 +374,7 @@
               </td>
             </tr>
 
-            <tr onmouseout="vol3dgs_stop()" onmouseover="vol3dgs_start()">
+            <tr class="highlighted" onmouseout="vol3dgs_stop()" onmouseover="vol3dgs_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
                 <div class="one">
                   <div class="two" id='vol3dgs_image'><img src='images/room_comparison.gif' width="100%"></div>
